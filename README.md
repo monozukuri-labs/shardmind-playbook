@@ -9,7 +9,7 @@ The approach is public; the tooling stays private. This plugin holds method only
 ## Install
 
 ```
-/plugin marketplace add hakkisagdic/shardmind-playbook
+/plugin marketplace add monozukuri-labs/shardmind-playbook
 /plugin install shardmind-playbook@shardmind-playbook
 ```
 

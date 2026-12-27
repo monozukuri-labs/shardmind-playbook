@@ -4,6 +4,6 @@
   "description": "A method for running a long ML project with one autonomous lead agent: state files, a judgement-only loop, delegation, merge discipline, and pre-registered experiments.",
   "author": {"name": "Hakki Sagdic"},
   "license": "MIT",
-  "repository": "https://github.com/hakkisagdic/shardmind-playbook",
+  "repository": "https://github.com/monozukuri-labs/shardmind-playbook",
   "keywords": ["autonomous-agents", "project-management", "machine-learning", "experiments", "reinforcement-learning", "workflow"]
 }
